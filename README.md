@@ -14,6 +14,14 @@ Keep your Mac awake for a while, then let it sleep normally again. A small nativ
 
 Vigil holds a standard IOKit power assertion, the same mechanism the built-in `caffeinate` command uses. It asks for `PreventUserIdleDisplaySleep` (screen stays on) or `PreventUserIdleSystemSleep` (screen may turn off), and releases it the moment the timer ends, the watched app quits, or you stop it. You can see it while it runs with `pmset -g assertions`.
 
+## Install with Homebrew
+
+```sh
+brew install dominik-meszaros/tap/vigil
+```
+
+Homebrew builds Vigil from source (it needs Xcode), then tells you how to open it.
+
 ## Build
 
 Requires macOS 14+ and Xcode 15+.
