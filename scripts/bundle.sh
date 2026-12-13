@@ -3,8 +3,8 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 VERSION="${1:-1.0}"
-swift build -c release --arch arm64 --arch x86_64 --product Vigil
-BIN="$(swift build -c release --arch arm64 --arch x86_64 --show-bin-path)"
+swift build ${SWIFT_BUILD_FLAGS:-} -c release --arch arm64 --arch x86_64 --product Vigil
+BIN="$(swift build ${SWIFT_BUILD_FLAGS:-} -c release --arch arm64 --arch x86_64 --show-bin-path)"
 OUT="build/Vigil.app"
 rm -rf "$OUT"; mkdir -p "$OUT/Contents/MacOS" "$OUT/Contents/Resources"
 cp "$BIN/Vigil" "$OUT/Contents/MacOS/Vigil"
