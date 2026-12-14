@@ -40,3 +40,7 @@ Don't want to build it? A signed, notarized build with automatic updates is $4.9
 ## License
 
 MIT. Vigil is made by [Desktop Goods](https://desktopgoods.app), a small shop of native Mac utilities. See also [Tuck](https://github.com/dominik-meszaros/tuck), an open source menu bar icon hider.
+
+## Listed on
+
+[Open Source Alternative](https://opensourcealternative.dev), a directory of open source replacements for paid apps.
